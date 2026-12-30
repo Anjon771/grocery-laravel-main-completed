@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Say Cheese | Four flashes</title>
+<meta name="description" content="A clothes shop page where a photo booth flashes four times and prints a strip as you scroll.">
+<link rel="icon" href="img/camera.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Say Cheese</a>
+  <nav aria-label="Main"><a href="#make">Booth</a><a href="#menu">Clothes</a><a href="#about">Bad photos</a><a href="#find">Find us</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<div class="strip" aria-hidden="true"><i style="background:#ffd23f"><img src="img/b-tux.webp" alt=""></i><i style="background:#9ee7c8"><img src="img/b-coat.webp" alt=""></i><i style="background:#ffb0a0"><img src="img/b-scarf.webp" alt=""></i><i style="background:#a9d4ff"><img src="img/b-dress.webp" alt=""></i></div>
+  <h1><span><i>Four</i></span> <span><i>flashes</i></span></h1>
+  <div class="say"><p>Clothes that look good in the third picture, when you have stopped posing.</p><a class="btn" href="#menu">See the clothes</a></div>
+</div></section>
+
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><svg viewBox="0 0 600 600"><defs><clipPath id="vw"><rect x="52" y="116" width="256" height="280" rx="14"/></clipPath><clipPath id="sl"><rect x="380" y="86" width="220" height="514"/></clipPath></defs><rect x="0" y="20" width="360" height="566" rx="26" fill="#e23a6e"/><rect x="0" y="20" width="360" height="66" rx="26" fill="#2b1230"/><text x="180" y="64" text-anchor="middle" font-size="27" fill="#ffd23f">PHOTOS</text><rect x="34" y="98" width="292" height="316" rx="24" fill="#2b1230"/>
+<g clip-path="url(#vw)"><g class="po" transform="translate(52 116)"><g><rect width="256" height="280" fill="#ffd23f"/><image href="img/b-tux.webp" width="256" height="280" preserveAspectRatio="xMidYMax meet" /></g></g><g class="po" transform="translate(52 116)"><g><rect width="256" height="280" fill="#9ee7c8"/><image href="img/b-coat.webp" width="256" height="280" preserveAspectRatio="xMidYMax meet" /></g></g><g class="po" transform="translate(52 116)"><g><rect width="256" height="280" fill="#ffb0a0"/><image href="img/b-scarf.webp" width="256" height="280" preserveAspectRatio="xMidYMax meet" /></g></g><g class="po" transform="translate(52 116)"><g><rect width="256" height="280" fill="#a9d4ff"/><image href="img/b-dress.webp" width="256" height="280" preserveAspectRatio="xMidYMax meet" /></g></g><g id="cur"><path d="M52 100H84V410Q68 424 52 410Z" fill="#93399f"/><path d="M84 100H116V410Q100 424 84 410Z" fill="#7a2a86"/><path d="M116 100H148V410Q132 424 116 410Z" fill="#93399f"/><path d="M148 100H180V410Q164 424 148 410Z" fill="#7a2a86"/><path d="M180 100H212V410Q196 424 180 410Z" fill="#93399f"/><path d="M212 100H244V410Q228 424 212 410Z" fill="#7a2a86"/><path d="M244 100H276V410Q260 424 244 410Z" fill="#93399f"/><path d="M276 100H308V410Q292 424 276 410Z" fill="#7a2a86"/></g><rect id="fl" x="52" y="116" width="256" height="280" fill="#fff"/></g><circle cx="180" cy="492" r="54" fill="#2b1230"/><text id="cn" x="180" y="511" text-anchor="middle" font-size="50" fill="#ffd23f">3</text><g id="lam" fill="#fff6cf"><circle cx="66" cy="492" r="22"/><circle cx="294" cy="492" r="22"/></g>
+<rect x="376" y="54" width="206" height="42" rx="14" fill="#2b1230"/><rect x="392" y="80" width="174" height="10" rx="5" fill="#000"/><g clip-path="url(#sl)"><g id="st"><rect x="402" y="0" width="154" height="508" rx="6" fill="#fff"/><g transform="translate(414 12)"><g class="pr"><g><rect width="130" height="114" fill="#ffd23f"/><image href="img/b-tux.webp" width="130" height="114" preserveAspectRatio="xMidYMax meet" /></g></g></g><g transform="translate(414 134)"><g class="pr"><g><rect width="130" height="114" fill="#9ee7c8"/><image href="img/b-coat.webp" width="130" height="114" preserveAspectRatio="xMidYMax meet" /></g></g></g><g transform="translate(414 256)"><g class="pr"><g><rect width="130" height="114" fill="#ffb0a0"/><image href="img/b-scarf.webp" width="130" height="114" preserveAspectRatio="xMidYMax meet" /></g></g></g><g transform="translate(414 378)"><g class="pr"><g><rect width="130" height="114" fill="#a9d4ff"/><image href="img/b-dress.webp" width="130" height="114" preserveAspectRatio="xMidYMax meet" /></g></g></g></g></g></svg></div>
+  <div><h2>Curtain, please</h2><ol id="steps">
+    <li><h3>Serious one first</h3><p>For the passport, you say.</p></li>
+    <li><h3>Now a nice one</h3><p>That is the face you make at bank managers.</p></li>
+    <li><h3>Forget the camera</h3><p>There. That was the one.</p></li>
+    <li><h3>Wait for it</h3><p>Four minutes. Do not touch, it is still wet.</p></li>
+  </ol></div>
+</div></div></section>
+
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Worn in the pictures</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
+
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">We like the bad ones</h2><p class="rise">Bring a photo where you look terrible in something from us. If it makes the whole shop laugh, the next T-shirt is free.</p><p class="rise">The wall by the door is full of them. Ask for the man with the goose.</p></div>
+  <div class="pic2 rise"><img src="img/knit.webp" alt="A person in a soft one-shoulder jumper" width="266" height="396" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/camera.webp" alt="A black camera with its flash up" width="404" height="398" loading="lazy"></div>
+  <div><h2 class="rise">Next to the station clock</h2><p class="rise">The booth is by the changing rooms. It takes coins and is always a bit too warm. Two people fit. Four people have tried.</p><p class="rise"><a class="btn" href="#menu">Choose something</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(19.6vw,313px)"><span style="--i:0">C</span><span style="--i:1">h</span><span style="--i:2">e</span><span style="--i:3">e</span><span style="--i:4">s</span><span style="--i:5">e</span></p><div class="wrap foot"><p>You blinked. We kept it.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
+</html>
